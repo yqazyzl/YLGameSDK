@@ -44,11 +44,6 @@ publishing {
     }
 }
 dependencies {
-    implementation(libs.appcompat)
-    implementation(libs.material)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.espresso.core)
-    androidTestImplementation(libs.ext.junit)
     // Import the BoM for the Firebase platform
     implementation(platform("com.google.firebase:firebase-bom:34.11.0"))
 

@@ -44,8 +44,5 @@ publishing {
     }
 }
 dependencies {
-    implementation(libs.appcompat.v7)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.android.espresso.core)
-    androidTestImplementation(libs.runner)
+
 }
