@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ylgame.ylgamesdk",
+    "module": "Core",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "Core-1.0.0.aar",
+          "url": "Core-1.0.0.aar",
+          "size": 1660,
+          "sha512": "2e6eac1908b4aaeb601a09b35db27603614d86fe6a0fb558c6f09aee54ae94d9084f324e10e70bcded8e896d87376ed8c5f8db22a5ba65194833ab3357b54c82",
+          "sha256": "3c7e0a88af814c5ea301ead9d2baa2de6db41ce7edd6f52686f6d689bde53bae",
+          "sha1": "797a10d176cdd1d9f7cd7c67b6e9fb465d689ad3",
+          "md5": "ba3f66c9598de8f548756bcc6d9a98ab"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "Core-1.0.0.aar",
+          "url": "Core-1.0.0.aar",
+          "size": 1660,
+          "sha512": "2e6eac1908b4aaeb601a09b35db27603614d86fe6a0fb558c6f09aee54ae94d9084f324e10e70bcded8e896d87376ed8c5f8db22a5ba65194833ab3357b54c82",
+          "sha256": "3c7e0a88af814c5ea301ead9d2baa2de6db41ce7edd6f52686f6d689bde53bae",
+          "sha1": "797a10d176cdd1d9f7cd7c67b6e9fb465d689ad3",
+          "md5": "ba3f66c9598de8f548756bcc6d9a98ab"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Core-1.0.0-sources.jar",
+          "url": "Core-1.0.0-sources.jar",
+          "size": 1035,
+          "sha512": "4a4c8a5d5678fdbedc7aeb03925f831cfd21b8f1c9272a1dee47329147627832cdf8c03e5a53548a845efcd04f2cca8b3f9d8c0542f66da01ec87fbd46df24ed",
+          "sha256": "e1c819e8e8c9cb004151a559a63ff877d86cfd68c9b9e0442425bf14769a2c97",
+          "sha1": "95ac287a5ebded82244bc183090c5931c4c01f18",
+          "md5": "26c1319143cce6d20b93474223243509"
+        }
+      ]
+    }
+  ]
+}

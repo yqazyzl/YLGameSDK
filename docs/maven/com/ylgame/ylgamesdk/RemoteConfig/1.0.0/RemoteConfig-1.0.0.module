@@ -1,0 +1,115 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ylgame.ylgamesdk",
+    "module": "RemoteConfig",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "RemoteConfig-1.0.0.aar",
+          "url": "RemoteConfig-1.0.0.aar",
+          "size": 3364,
+          "sha512": "c90ec6aa79427e1125ce1739ba08f9c266b925232f376e8dc3417a889c51e99a3e06520330bd55f466b8a353b451f4d29d1f8832b964ad00383be53869cd5952",
+          "sha256": "c0eb402eac8a0a03f355fa8b4c522d9f57d852cf4290d9d6dd12746c3a065197",
+          "sha1": "8c3f082e1cdee1ef4d0b184a542b11a953a3fac4",
+          "md5": "1651a0c090287909a44fe2f9108855cb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "34.11.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-config"
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-analytics"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "RemoteConfig-1.0.0.aar",
+          "url": "RemoteConfig-1.0.0.aar",
+          "size": 3364,
+          "sha512": "c90ec6aa79427e1125ce1739ba08f9c266b925232f376e8dc3417a889c51e99a3e06520330bd55f466b8a353b451f4d29d1f8832b964ad00383be53869cd5952",
+          "sha256": "c0eb402eac8a0a03f355fa8b4c522d9f57d852cf4290d9d6dd12746c3a065197",
+          "sha1": "8c3f082e1cdee1ef4d0b184a542b11a953a3fac4",
+          "md5": "1651a0c090287909a44fe2f9108855cb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "RemoteConfig-1.0.0-sources.jar",
+          "url": "RemoteConfig-1.0.0-sources.jar",
+          "size": 2026,
+          "sha512": "e178059175041134bc38bc1058f1e6bcc4ef1adbe394daa0658564f09cfa1712b3942015d3467616eb0bdf4e0672269058b910e5d7543de524203d7aba315900",
+          "sha256": "44357a4bfbe658cf70ee0c17ded9f8f0d04189c76ff78baac6ddd1a89c7e1c7d",
+          "sha1": "cf0e220c5da97606fbdb2b10571a0b0b884e315a",
+          "md5": "86733aa88104b80ea69b887c6ecaa266"
+        }
+      ]
+    }
+  ]
+}

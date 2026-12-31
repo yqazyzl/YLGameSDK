@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ylgame.ylgamesdk",
+    "module": "Ads",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "Ads-1.0.0.aar",
+          "url": "Ads-1.0.0.aar",
+          "size": 17034,
+          "sha512": "56dd763969aad3e3373b4efae5e815860d17027035a9b1561a9f07a0337f9f7aa56118a908bdf722bf870c331c9516a7b5c8890a04a70eee4b315a63ea03533d",
+          "sha256": "4dc3c5c9db875ff97b1d54831de6008d9dcc535fd788bca546fe3332590b53b6",
+          "sha1": "1e2e7faab33636944299d8e2b00be1e23c5345b1",
+          "md5": "c5ec556fadab50b4e31be766a3c9d44d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.libraries.ads.mobile.sdk",
+          "module": "ads-mobile-sdk",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "Ads-1.0.0.aar",
+          "url": "Ads-1.0.0.aar",
+          "size": 17034,
+          "sha512": "56dd763969aad3e3373b4efae5e815860d17027035a9b1561a9f07a0337f9f7aa56118a908bdf722bf870c331c9516a7b5c8890a04a70eee4b315a63ea03533d",
+          "sha256": "4dc3c5c9db875ff97b1d54831de6008d9dcc535fd788bca546fe3332590b53b6",
+          "sha1": "1e2e7faab33636944299d8e2b00be1e23c5345b1",
+          "md5": "c5ec556fadab50b4e31be766a3c9d44d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Ads-1.0.0-sources.jar",
+          "url": "Ads-1.0.0-sources.jar",
+          "size": 6103,
+          "sha512": "18bce5738a5ec4706d15ff16c1d67b0cf19e67b9736e9fd77d2986c971b97f076578b9f06ddafdf28e623b16028f8aabe5eb1c9f8e54cbe3f854524dae3d61ee",
+          "sha256": "1ebdb56992c0461a502d35f24e449f2a38311e190fa9026da3b8353b2218a575",
+          "sha1": "77ecbfa762df06c78c15bb755342fd617a346a32",
+          "md5": "e869642c1b09d12d8a1fa1fd836b305e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ylgame.ylgamesdk",
+    "module": "Analytics",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "Analytics-1.0.0.aar",
+          "url": "Analytics-1.0.0.aar",
+          "size": 2753,
+          "sha512": "d92d3e0df9736ea29828398009af1d094d6911f1d709db879676ec4767e69c176f1429d587733b6152bc404bb9f8b6aacd9a57652ce312f60c6df51e1d8ae67f",
+          "sha256": "7b9e3bdac5e18af28652cba90cb1709263c4e71a4cf7b7f9a65b07300a0a42a0",
+          "sha1": "3d1ed46de7593421abdae99b7cc3cd56827df3a9",
+          "md5": "8175d524cfb484fd343cde508685cd40"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "34.11.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-analytics"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "Analytics-1.0.0.aar",
+          "url": "Analytics-1.0.0.aar",
+          "size": 2753,
+          "sha512": "d92d3e0df9736ea29828398009af1d094d6911f1d709db879676ec4767e69c176f1429d587733b6152bc404bb9f8b6aacd9a57652ce312f60c6df51e1d8ae67f",
+          "sha256": "7b9e3bdac5e18af28652cba90cb1709263c4e71a4cf7b7f9a65b07300a0a42a0",
+          "sha1": "3d1ed46de7593421abdae99b7cc3cd56827df3a9",
+          "md5": "8175d524cfb484fd343cde508685cd40"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Analytics-1.0.0-sources.jar",
+          "url": "Analytics-1.0.0-sources.jar",
+          "size": 1672,
+          "sha512": "fdac5143dbb6a2234af287464b60ce2bf3a0bb64a883ba0f64ec4b2ade42615c4b157f4ccee52416358c310955c029ff5453b59fd6b2170a981bad3d88c71c23",
+          "sha256": "43adc844ebd609526862c9dff7434ef30f42c3510d667709ba7db684c5513247",
+          "sha1": "d68b5a408a3d472a4ac50d66d19f3281851147ee",
+          "md5": "35e01a0cdd5cd9673ed56d315b8ff66d"
+        }
+      ]
+    }
+  ]
+}
