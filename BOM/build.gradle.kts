@@ -10,7 +10,7 @@ dependencies {
         api("com.ylgame.ylgamesdk:Core:1.0.0")
         api("com.ylgame.ylgamesdk:Analytics:1.0.0")
         api("com.ylgame.ylgamesdk:RemoteConfig:1.0.0")
-        api("com.ylgame.ylgamesdk:Ads:1.0.0")
+        api("com.ylgame.ylgamesdk:Ads:1.0.1")
     }
 }
 
@@ -20,7 +20,7 @@ publishing {
         register<MavenPublication>("bom") {
             groupId = "com.ylgame.ylgamesdk"
             artifactId = "BOM"
-            version = "1.0.1.beta" // BoM 自己的版本号
+            version = "1.0.2.beta" // BoM 自己的版本号
 
             // 注意：这里绑定的是 javaPlatform，而不是 release
             from(components["javaPlatform"])
