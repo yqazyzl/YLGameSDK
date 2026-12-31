@@ -69,6 +69,7 @@ public class AdmobAdsManager implements IAdsManager{
     @Override
     public void LoadBannerAds() {
         if(bannerAdView == null){
+            bannerAdView = new AdView(activity);
             // 1. 创建 FrameLayout 专属的布局参数
             FrameLayout.LayoutParams params = new FrameLayout.LayoutParams(
                     FrameLayout.LayoutParams.WRAP_CONTENT, // 宽度自适应（或用 MATCH_PARENT）

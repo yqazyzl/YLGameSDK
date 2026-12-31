@@ -31,7 +31,7 @@ publishing {
         register<MavenPublication>("release") {
             groupId = "com.ylgame.ylgamesdk"
             artifactId = "Ads"
-            version = "1.0.0"
+            version = "1.0.1"
 
             // 绑定上面声明的 release 变体产物
             afterEvaluate {

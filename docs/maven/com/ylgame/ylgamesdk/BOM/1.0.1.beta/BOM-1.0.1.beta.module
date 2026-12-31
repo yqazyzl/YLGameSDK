@@ -1,0 +1,92 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ylgame.ylgamesdk",
+    "module": "BOM",
+    "version": "1.0.1.beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "Core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "Analytics",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "RemoteConfig",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "Ads",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "Core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "Analytics",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "RemoteConfig",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.ylgame.ylgamesdk",
+          "module": "Ads",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ]
+    }
+  ]
+}
