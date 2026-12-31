@@ -11,6 +11,7 @@
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/Ads" />
             <option value="$PROJECT_DIR$/Analytics" />
+            <option value="$PROJECT_DIR$/BOM" />
             <option value="$PROJECT_DIR$/Core" />
             <option value="$PROJECT_DIR$/RemoteConfig" />
           </set>

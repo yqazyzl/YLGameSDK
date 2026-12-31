@@ -1,23 +1,48 @@
 plugins {
     alias(libs.plugins.android.library)
+    // 【关键 1】引入 Maven 发布插件
+    id("maven-publish")
 }
 
 android {
     namespace = "com.ylgame.ylgamesdk.ads"
     compileSdk {
-        version = release(37)
+        version = release(34)
     }
 
     defaultConfig {
         minSdk = 24
-
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+    // 【关键 2】告诉 Android Gradle 插件：我们需要把 release 版本打包导出
+    publishing {
+        singleVariant("release") {
+            withSourcesJar() // 顺便把源码也打进去，方便调用方看注释
+        }
+    }
+}
 
+// 【关键 3】配置导出的 Maven 坐标（GroupId : ArtifactId : Version）
+publishing {
+    publications {
+        register<MavenPublication>("release") {
+            groupId = "com.ylgame.ylgamesdk"
+            artifactId = "Ads"
+            version = "1.0.0"
+
+            // 绑定上面声明的 release 变体产物
+            afterEvaluate {
+                from(components["release"])
+            }
+        }
+    }
+    repositories {
+        // 发布到电脑本地的 Maven 仓库（路径：C:\Users\你的用户名\.m2\repository 或 Mac 的 ~/.m2/repository）
+        mavenLocal()
+    }
 }
 
 dependencies {
