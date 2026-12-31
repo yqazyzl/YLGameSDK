@@ -23,4 +23,7 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "YLGameSDK"
- 
+include(":Core")
+include(":Analytics")
+include(":RemoteConfig")
+include(":Ads")
