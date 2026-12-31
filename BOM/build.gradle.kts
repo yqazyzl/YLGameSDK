@@ -20,7 +20,7 @@ publishing {
         register<MavenPublication>("bom") {
             groupId = "com.ylgame.ylgamesdk"
             artifactId = "BOM"
-            version = "2026.12.01" // BoM 自己的版本号
+            version = "1.0.0.beta" // BoM 自己的版本号
 
             // 注意：这里绑定的是 javaPlatform，而不是 release
             from(components["javaPlatform"])

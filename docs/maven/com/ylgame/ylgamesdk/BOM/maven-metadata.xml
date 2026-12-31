@@ -3,11 +3,12 @@
   <groupId>com.ylgame.ylgamesdk</groupId>
   <artifactId>BOM</artifactId>
   <versioning>
-    <latest>2026.12.01</latest>
-    <release>2026.12.01</release>
+    <latest>1.0.0.beta</latest>
+    <release>1.0.0.beta</release>
     <versions>
       <version>2026.12.01</version>
+      <version>1.0.0.beta</version>
     </versions>
-    <lastUpdated>20261231080446</lastUpdated>
+    <lastUpdated>20261231081417</lastUpdated>
   </versioning>
 </metadata>
