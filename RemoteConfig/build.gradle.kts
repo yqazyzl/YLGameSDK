@@ -40,7 +40,13 @@ publishing {
     }
     repositories {
         // 发布到电脑本地的 Maven 仓库（路径：C:\Users\你的用户名\.m2\repository 或 Mac 的 ~/.m2/repository）
-        mavenLocal()
+        //mavenLocal()
+
+        maven {
+            name = "GitHubPagesMaven"
+            // 直接把产物生成到项目根目录的 docs/maven 文件夹下
+            url = uri("${rootProject.projectDir}/docs/maven")
+        }
     }
 }
 dependencies {
